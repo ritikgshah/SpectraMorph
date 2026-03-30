@@ -1,6 +1,6 @@
 # SpectraMorph: Structured Latent Learning for Self-Supervised Hyperspectral Super-Resolution
 
-**Authors:** Ritik Shah ([rgshah@umass.edu](mailto:rgshah@umass.edu)), Marco Duarte ([mduarte@ecs.umass.edu](mailto:mduarte@ecs.umass.edu))
+**Authors:** Ritik Shah ([ritik.shah@aritheon.com](mailto:ritik.shah@aritheon.com)), Marco Duarte ([mduarte@ecs.umass.edu](mailto:mduarte@ecs.umass.edu))
 
 Published at IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP) 2026
 
